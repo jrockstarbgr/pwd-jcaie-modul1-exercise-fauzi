@@ -104,7 +104,9 @@ def show_expenses(expenses: list):
    print("\n")
 
 def calculate_total(expenses: list):
-   total = sum(expense["amount"] for expense in expenses)
+   total = 0
+   for expense in expenses:
+      total += expense["amount"]
    return total
 
 def search_expense(expenses: list):

@@ -25,7 +25,7 @@ Invalid category!
 
 # Write your solution below
 valid_categories = ["Food and Beverage","Transportation","Payment and Installation","Entertainment","Others"]
-category = input("Entry valid expense category : ").strip().capitalize()
+category = input("Entry valid expense category : ").strip()
 
 if category in valid_categories:
     print("Category accepted.")
