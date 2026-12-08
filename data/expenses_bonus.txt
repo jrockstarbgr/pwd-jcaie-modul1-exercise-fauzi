@@ -1,0 +1,3 @@
+food,100
+fuel,200
+food,50
