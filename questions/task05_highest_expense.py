@@ -28,3 +28,11 @@ expenses = [
 ]
 
 # Write your solution below
+for expense in expenses:
+    if expense["amount"] == max(expense["amount"] for expense in expenses):
+        highest_expense = expense
+        break
+
+print("Highest Expense")
+print(f"Category : {highest_expense['category']}")
+print(f"Amount   : Rp{highest_expense['amount']}")
