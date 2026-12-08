@@ -29,3 +29,8 @@ expenses = [
 ]
 
 # Write your solution below
+
+print(f"NO {'Category':<20} {'Amount':>10}")
+for i in range(len(expenses)):
+    exp = expenses[i]
+    print(f"{i + 1}. {exp['category']:<20} {exp['amount']:>10}")

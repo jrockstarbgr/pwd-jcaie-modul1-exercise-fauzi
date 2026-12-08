@@ -25,3 +25,8 @@ expenses = [
 ]
 
 # Write your solution below
+total = 0.0
+for exp in expenses:
+    total += int(exp["amount"])
+
+print(f"Total Expense: Rp{total}")

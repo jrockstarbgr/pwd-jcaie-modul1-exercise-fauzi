@@ -24,3 +24,15 @@ expenses = [
 """
 
 # Write your solution below
+expenses = []
+
+for i in range(5):
+    category = input("Masukkan category: ").strip()
+    amount = int(input("Masukkan jumlah biaya: "))
+
+    expenses.append({
+        "category": category,
+        "amount": amount
+    })
+
+print(expenses)
