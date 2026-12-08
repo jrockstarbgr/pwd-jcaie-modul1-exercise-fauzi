@@ -97,8 +97,10 @@ def show_expenses(expenses: list):
    if not expenses:
       print("\nNo expenses to show.\n")
       return
-   for expense in expenses:
-      print(f"{expense['category']} : Rp{expense['amount']}")
+   print(f"NO {'Category':<20} {'Amount':>10}")
+   for i in range(len(expenses)):
+      exp = expenses[i]
+      print(f"{i + 1}. {exp['category']:<20} {exp['amount']:>10}")
    print("\n")
 
 def calculate_total(expenses: list):
