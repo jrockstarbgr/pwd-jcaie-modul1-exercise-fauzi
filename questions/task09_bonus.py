@@ -125,30 +125,34 @@ def save_expenses(expenses: list):
          file.write(f"{expense['category']},{expense['amount']}\n")
    print("Expenses successfully saved.\n")
 
-while True:
-    print("========== Expense Tracker ==========")
-    print("1. Add Expense")
-    print("2. View Expenses")
-    print("3. Calculate Total Expense")
-    print("4. Search Expense")
-    print("5. Save Expenses")
-    print("6. Exit")
-    
-    choice = input("\nChoose: ")
-    
-    if choice == "1":
-        add_expense(expenses)
-    elif choice == "2":
-        show_expenses(expenses)
-    elif choice == "3":
-        total = calculate_total(expenses)
-        print(f"\nTotal Expense: Rp{total}\n")
-    elif choice == "4":
-        search_expense(expenses)
-    elif choice == "5":
-        save_expenses(expenses)
-    elif choice == "6":
-        print("Exiting the application.")
-        break
-    else:
-        print("Invalid choice.")
+def show_menu(expenses: list):
+   print("========== Expense Tracker ==========")
+   print("1. Add Expense")
+   print("2. View Expenses")
+   print("3. Calculate Total Expense")
+   print("4. Search Expense")
+   print("5. Save Expenses")
+   print("6. Exit")
+
+   choice = input("\nChoose: ")
+
+   if choice == "1":
+      add_expense(expenses)
+   elif choice == "2":
+      show_expenses(expenses)
+   elif choice == "3":
+      total = calculate_total(expenses)
+      print(f"\nTotal Expense: Rp{total}\n")
+   elif choice == "4":
+      search_expense(expenses)
+   elif choice == "5":
+      save_expenses(expenses)
+   elif choice == "6":
+      print("Exiting the application.")
+      return False
+   else:
+      print("Invalid choice.")
+
+   show_menu(expenses)
+
+show_menu(expenses)
